@@ -1,1 +1,44 @@
+.parent {
+  background-color: #7cf900;
+  color: #000000;
+  padding: 1rem 1.25rem;
+  max-width: 28rem;
+}
 
+.parent h1 {
+  margin-block: 0 1rem;
+}
+
+.child {
+  padding: 0.75rem 0.5rem;
+}
+
+.child h2 {
+  margin-block: 0.25rem 0.75rem;
+}
+
+.child-1 {
+  background-color: #cf611f;
+  color: #000000;
+}
+
+.child-2 {
+  background-color: #ffd100;
+  color: #000000;
+}
+
+.child button {
+  font: inherit;
+  padding: 0.25rem 0.6rem;
+  min-height: 24px;
+  cursor: pointer;
+}
+
+.child button:focus-visible {
+  outline: 3px solid #0b57d0;
+  outline-offset: 2px;
+}
+
+.parent p {
+  margin-block: 1rem 0.25rem;
+}
